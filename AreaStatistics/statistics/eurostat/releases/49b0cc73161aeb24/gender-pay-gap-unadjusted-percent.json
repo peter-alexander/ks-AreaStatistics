@@ -17,7 +17,7 @@
 		"providerName": "Eurostat",
 		"dataset": "Gender pay gap in unadjusted form by NACE Rev. 2 activity - structure of earnings survey methodology",
 		"datasetId": "earn_gr_gpgr2",
-		"updated": "2026-10-27T23:00:00+0100",
+		"updated": "2026-11-27T23:00:00+0100",
 		"filters": {
 			"freq": "A",
 			"unit": "PC",
@@ -632,7 +632,7 @@
 			"country:MLT": 4.9,
 			"country:NLD": 11.2,
 			"country:NOR": 13,
-			"country:POL": 4.0,
+			"country:POL": 4,
 			"country:PRT": 7,
 			"country:ROU": 3.7,
 			"country:SVK": 15.7,
