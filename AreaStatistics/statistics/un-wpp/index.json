@@ -8,12 +8,12 @@
 		"licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
 		"attribution": "United Nations, Department of Economic and Social Affairs, Population Division"
 	},
-	"retrievedAt": "2026-11-03T12:16:35.952177Z",
+	"retrievedAt": "2026-12-04T05:30:04.722051Z",
 	"activeSnapshot": "5b336b3ef05dc3f8",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=41634320287-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=47274295327-1",
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
 	},
 	"dataset": {
