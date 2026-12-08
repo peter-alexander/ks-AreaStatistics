@@ -8,10 +8,10 @@
 		"licenseUrl": "https://datacatalog.worldbank.org/public-licenses",
 		"attribution": "World Bank"
 	},
-	"retrievedAt": "2026-12-01T22:39:51.754126Z",
+	"retrievedAt": "2026-12-08T15:30:32.236291Z",
 	"activeSnapshot": "690e99121813f54c",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=46762076066-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=48094372132-1",
 		"schema": "kartensammlung.area-registry/v1",
 		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
