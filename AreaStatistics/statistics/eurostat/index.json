@@ -8,10 +8,10 @@
 		"licenseUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
 		"attribution": "Eurostat"
 	},
-	"retrievedAt": "2026-12-03T04:22:00.283430Z",
+	"retrievedAt": "2026-12-09T18:29:18.469207Z",
 	"activeSnapshot": "49b0cc73161aeb24",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=47034690861-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=48374355293-1",
 		"schema": "kartensammlung.area-registry/v1",
 		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
