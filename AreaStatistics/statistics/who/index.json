@@ -8,12 +8,12 @@
 		"licenseUrl": "https://data.who.int/about/data/terms-and-conditions",
 		"attribution": "World Health Organization (WHO)"
 	},
-	"retrievedAt": "2026-11-09T14:02:13.257608Z",
+	"retrievedAt": "2026-12-09T19:07:09.538074Z",
 	"activeSnapshot": "99df85dc4279525e",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=42630744232-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=48382003841-1",
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 249
 	},
 	"indicators": [
