@@ -8,12 +8,12 @@
 		"licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
 		"attribution": "WHO/UNICEF Joint Monitoring Programme (JMP)"
 	},
-	"retrievedAt": "2026-11-10T13:47:22.812334Z",
+	"retrievedAt": "2026-12-10T21:22:19.754445Z",
 	"activeSnapshot": "70b41f93dacbdecb",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=42827705204-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=48650492920-1",
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
 	},
 	"dataset": {
