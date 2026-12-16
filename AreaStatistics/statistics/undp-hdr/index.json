@@ -8,47 +8,47 @@
 		"licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
 		"attribution": "United Nations Development Programme (UNDP), Human Development Report Office (HDRO)"
 	},
-	"retrievedAt": "2026-11-15T14:19:08.695253Z",
-	"activeSnapshot": "5d784ddf77f5bc00",
+	"retrievedAt": "2026-12-16T02:39:38.199397Z",
+	"activeSnapshot": "460344bf5c329d98",
 	"areaRegistry": {
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250,
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=43723675823-1"
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=49703419103-1"
 	},
 	"dataset": {
 		"documentationUrl": "https://hdr.undp.org/data-center/documentation-and-downloads",
-		"sourceUrl": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv",
+		"sourceUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Composite_indices_complete_time_series.csv",
 		"encoding": "cp1252",
-		"bytes": 2001263,
+		"bytes": 2170730,
 		"sourceSeries": {
 			"hdi": {
 				"sourceStartYear": 1990,
-				"sourceLatestYear": 2023
+				"sourceLatestYear": 2025
 			},
 			"ihdi": {
 				"sourceStartYear": 2010,
-				"sourceLatestYear": 2023
+				"sourceLatestYear": 2025
 			},
 			"loss": {
 				"sourceStartYear": 2010,
-				"sourceLatestYear": 2023
+				"sourceLatestYear": 2025
 			},
 			"gdi": {
 				"sourceStartYear": 1990,
-				"sourceLatestYear": 2023
+				"sourceLatestYear": 2025
 			},
 			"gii": {
 				"sourceStartYear": 1990,
-				"sourceLatestYear": 2023
+				"sourceLatestYear": 2025
 			},
 			"phdi": {
 				"sourceStartYear": 1990,
-				"sourceLatestYear": 2023
+				"sourceLatestYear": 2025
 			}
 		},
-		"lastModified": "Mon, 05 May 2025 22:39:12 GMT",
-		"etag": "\"68193e10-1e896f\""
+		"lastModified": "Fri, 27 Nov 2026 13:49:52 GMT",
+		"etag": "\"6b098a80-211f6a\""
 	},
 	"indicators": [
 		{
@@ -62,7 +62,7 @@
 				"label": "Index (0–1)"
 			},
 			"sourceIndicator": "hdi",
-			"path": "releases/5d784ddf77f5bc00/human-development-index.json",
+			"path": "releases/460344bf5c329d98/human-development-index.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -97,13 +97,15 @@
 				2020,
 				2021,
 				2022,
-				2023
+				2023,
+				2024,
+				2025
 			],
-			"defaultYear": 2023,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 193,
-				"latestYear": 2023,
+				"latestYear": 2025,
 				"areasInLatestYear": 193,
 				"areasInDefaultYear": 193
 			},
@@ -130,7 +132,7 @@
 				"label": "Index (0–1)"
 			},
 			"sourceIndicator": "ihdi",
-			"path": "releases/5d784ddf77f5bc00/inequality-adjusted-human-development-index.json",
+			"path": "releases/460344bf5c329d98/inequality-adjusted-human-development-index.json",
 			"availableYears": [
 				2010,
 				2011,
@@ -145,15 +147,17 @@
 				2020,
 				2021,
 				2022,
-				2023
+				2023,
+				2024,
+				2025
 			],
-			"defaultYear": 2023,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
-				"areasWithAnyValue": 170,
-				"latestYear": 2023,
-				"areasInLatestYear": 169,
-				"areasInDefaultYear": 169
+				"areasWithAnyValue": 177,
+				"latestYear": 2025,
+				"areasInLatestYear": 176,
+				"areasInDefaultYear": 176
 			},
 			"classification": {
 				"type": "fixed",
@@ -179,7 +183,7 @@
 				"symbol": "%"
 			},
 			"sourceIndicator": "loss",
-			"path": "releases/5d784ddf77f5bc00/hdi-inequality-loss-percent.json",
+			"path": "releases/460344bf5c329d98/hdi-inequality-loss-percent.json",
 			"availableYears": [
 				2010,
 				2011,
@@ -194,15 +198,17 @@
 				2020,
 				2021,
 				2022,
-				2023
+				2023,
+				2024,
+				2025
 			],
-			"defaultYear": 2023,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
-				"areasWithAnyValue": 170,
-				"latestYear": 2023,
-				"areasInLatestYear": 169,
-				"areasInDefaultYear": 169
+				"areasWithAnyValue": 177,
+				"latestYear": 2025,
+				"areasInLatestYear": 176,
+				"areasInDefaultYear": 176
 			},
 			"classification": {
 				"type": "fixed",
@@ -227,7 +233,7 @@
 				"label": "Verhältnis weiblicher zu männlichem HDI"
 			},
 			"sourceIndicator": "gdi",
-			"path": "releases/5d784ddf77f5bc00/gender-development-index.json",
+			"path": "releases/460344bf5c329d98/gender-development-index.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -262,13 +268,15 @@
 				2020,
 				2021,
 				2022,
-				2023
+				2023,
+				2024,
+				2025
 			],
-			"defaultYear": 2023,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 184,
-				"latestYear": 2023,
+				"latestYear": 2025,
 				"areasInLatestYear": 184,
 				"areasInDefaultYear": 184
 			},
@@ -295,7 +303,7 @@
 				"label": "Index (0–1)"
 			},
 			"sourceIndicator": "gii",
-			"path": "releases/5d784ddf77f5bc00/gender-inequality-index.json",
+			"path": "releases/460344bf5c329d98/gender-inequality-index.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -330,15 +338,17 @@
 				2020,
 				2021,
 				2022,
-				2023
+				2023,
+				2024,
+				2025
 			],
-			"defaultYear": 2023,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
-				"areasWithAnyValue": 172,
-				"latestYear": 2023,
-				"areasInLatestYear": 172,
-				"areasInDefaultYear": 172
+				"areasWithAnyValue": 181,
+				"latestYear": 2025,
+				"areasInLatestYear": 181,
+				"areasInDefaultYear": 181
 			},
 			"classification": {
 				"type": "fixed",
@@ -363,7 +373,7 @@
 				"label": "Index (0–1)"
 			},
 			"sourceIndicator": "phdi",
-			"path": "releases/5d784ddf77f5bc00/planetary-pressures-adjusted-human-development-index.json",
+			"path": "releases/460344bf5c329d98/planetary-pressures-adjusted-human-development-index.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -398,13 +408,15 @@
 				2020,
 				2021,
 				2022,
-				2023
+				2023,
+				2024,
+				2025
 			],
-			"defaultYear": 2023,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 156,
-				"latestYear": 2023,
+				"latestYear": 2025,
 				"areasInLatestYear": 156,
 				"areasInDefaultYear": 156
 			},
