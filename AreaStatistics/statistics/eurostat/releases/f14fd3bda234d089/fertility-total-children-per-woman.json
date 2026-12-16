@@ -27,7 +27,7 @@
 		"providerName": "Eurostat",
 		"dataset": "Fertility indicators",
 		"datasetId": "demo_find",
-		"updated": "2026-11-26T11:00:00+0100",
+		"updated": "2026-12-10T23:00:00+0100",
 		"filters": {
 			"freq": "A",
 			"indic_de": "TOTFERRT"
@@ -1663,7 +1663,7 @@
 			"country:UKR": 1.53
 		},
 		"2013": {
-			"country:ALB": 1.73,
+			"country:ALB": 1.79,
 			"country:AUT": 1.44,
 			"country:AZE": 1.98,
 			"country:BEL": 1.76,
@@ -1704,7 +1704,7 @@
 			"country:TUR": 2.08
 		},
 		"2014": {
-			"country:ALB": 1.73,
+			"country:ALB": 1.85,
 			"country:AUT": 1.46,
 			"country:AZE": 1.97,
 			"country:BEL": 1.74,
@@ -1748,7 +1748,7 @@
 			"country:UKR": 1.46
 		},
 		"2015": {
-			"country:ALB": 1.59,
+			"country:ALB": 1.76,
 			"country:ARM": 1.62,
 			"country:AUT": 1.49,
 			"country:AZE": 1.94,
@@ -1793,7 +1793,7 @@
 			"country:UKR": 1.36
 		},
 		"2016": {
-			"country:ALB": 1.54,
+			"country:ALB": 1.78,
 			"country:ARM": 1.62,
 			"country:AUT": 1.53,
 			"country:AZE": 1.9,
@@ -1838,7 +1838,7 @@
 			"country:XKX": 1.66
 		},
 		"2017": {
-			"country:ALB": 1.48,
+			"country:ALB": 1.78,
 			"country:ARM": 1.56,
 			"country:AUT": 1.52,
 			"country:AZE": 1.75,
@@ -1884,7 +1884,7 @@
 			"country:XKX": 1.65
 		},
 		"2018": {
-			"country:ALB": 1.37,
+			"country:ALB": 1.7,
 			"country:ARM": 1.57,
 			"country:AUT": 1.47,
 			"country:AZE": 1.73,
@@ -1930,6 +1930,7 @@
 			"country:XKX": 1.61
 		},
 		"2019": {
+			"country:ALB": 1.74,
 			"country:ARM": 1.6,
 			"country:AUT": 1.46,
 			"country:AZE": 1.81,
@@ -1973,7 +1974,7 @@
 			"country:XKX": 1.55
 		},
 		"2020": {
-			"country:ALB": 1.34,
+			"country:ALB": 1.75,
 			"country:AUT": 1.44,
 			"country:BEL": 1.55,
 			"country:BGR": 1.77,
@@ -2012,7 +2013,7 @@
 			"country:SWE": 1.67
 		},
 		"2021": {
-			"country:ALB": 1.31,
+			"country:ALB": 1.74,
 			"country:AUT": 1.48,
 			"country:BEL": 1.6,
 			"country:BGR": 1.8,
@@ -2050,7 +2051,7 @@
 			"country:SWE": 1.67
 		},
 		"2022": {
-			"country:ALB": 1.21,
+			"country:ALB": 1.63,
 			"country:AUT": 1.41,
 			"country:BEL": 1.53,
 			"country:BGR": 1.78,
@@ -2090,6 +2091,7 @@
 			"country:TUR": 1.63
 		},
 		"2023": {
+			"country:ALB": 1.61,
 			"country:AUT": 1.32,
 			"country:BEL": 1.47,
 			"country:BGR": 1.81,

@@ -8,10 +8,10 @@
 		"licenseUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
 		"attribution": "Eurostat"
 	},
-	"retrievedAt": "2026-12-09T18:29:18.469207Z",
-	"activeSnapshot": "49b0cc73161aeb24",
+	"retrievedAt": "2026-12-16T15:39:41.547626Z",
+	"activeSnapshot": "f14fd3bda234d089",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=48374355293-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=49835559810-1",
 		"schema": "kartensammlung.area-registry/v1",
 		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
@@ -29,7 +29,7 @@
 				"symbol": "%"
 			},
 			"sourceDataset": "earn_gr_gpgr2",
-			"path": "releases/49b0cc73161aeb24/gender-pay-gap-unadjusted-percent.json",
+			"path": "releases/f14fd3bda234d089/gender-pay-gap-unadjusted-percent.json",
 			"availableYears": [
 				2007,
 				2008,
@@ -72,7 +72,7 @@
 				"symbol": "€"
 			},
 			"sourceDataset": "earn_mw_cur",
-			"path": "releases/49b0cc73161aeb24/minimum-wage-eur-per-month.json",
+			"path": "releases/f14fd3bda234d089/minimum-wage-eur-per-month.json",
 			"availableYears": [
 				1999,
 				2000,
@@ -136,7 +136,7 @@
 				"symbol": "PPS"
 			},
 			"sourceDataset": "earn_mw_cur",
-			"path": "releases/49b0cc73161aeb24/minimum-wage-pps-per-month.json",
+			"path": "releases/f14fd3bda234d089/minimum-wage-pps-per-month.json",
 			"availableYears": [
 				1999,
 				2000,
@@ -200,7 +200,7 @@
 				"symbol": "%"
 			},
 			"sourceDataset": "une_rt_a",
-			"path": "releases/49b0cc73161aeb24/unemployment-total-percent.json",
+			"path": "releases/f14fd3bda234d089/unemployment-total-percent.json",
 			"availableYears": [
 				2003,
 				2004,
@@ -231,9 +231,9 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 35,
 				"latestYear": 2025,
-				"areasInLatestYear": 34,
+				"areasInLatestYear": 35,
 				"broadCoverageThreshold": 25,
-				"areasInDefaultYear": 34
+				"areasInDefaultYear": 35
 			},
 			"classification": {
 				"type": "fixed",
@@ -259,7 +259,7 @@
 				"symbol": "%"
 			},
 			"sourceDataset": "une_rt_a",
-			"path": "releases/49b0cc73161aeb24/unemployment-youth-percent.json",
+			"path": "releases/f14fd3bda234d089/unemployment-youth-percent.json",
 			"availableYears": [
 				2003,
 				2004,
@@ -290,9 +290,9 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 35,
 				"latestYear": 2025,
-				"areasInLatestYear": 34,
+				"areasInLatestYear": 35,
 				"broadCoverageThreshold": 25,
-				"areasInDefaultYear": 34
+				"areasInDefaultYear": 35
 			},
 			"classification": {
 				"type": "fixed",
@@ -318,7 +318,7 @@
 				"symbol": "%"
 			},
 			"sourceDataset": "lfsi_emp_a",
-			"path": "releases/49b0cc73161aeb24/employment-age-20-64-percent.json",
+			"path": "releases/f14fd3bda234d089/employment-age-20-64-percent.json",
 			"availableYears": [
 				2003,
 				2004,
@@ -349,9 +349,9 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 35,
 				"latestYear": 2025,
-				"areasInLatestYear": 34,
+				"areasInLatestYear": 35,
 				"broadCoverageThreshold": 25,
-				"areasInDefaultYear": 34
+				"areasInDefaultYear": 35
 			},
 			"classification": {
 				"type": "fixed",
@@ -377,7 +377,7 @@
 				"symbol": "Jahre"
 			},
 			"sourceDataset": "demo_mlexpec",
-			"path": "releases/49b0cc73161aeb24/life-expectancy-at-birth-years.json",
+			"path": "releases/f14fd3bda234d089/life-expectancy-at-birth-years.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -477,7 +477,7 @@
 				"label": "Kinder je Frau"
 			},
 			"sourceDataset": "demo_find",
-			"path": "releases/49b0cc73161aeb24/fertility-total-children-per-woman.json",
+			"path": "releases/f14fd3bda234d089/fertility-total-children-per-woman.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -577,7 +577,7 @@
 				"label": "Gini-Koeffizient (0–100)"
 			},
 			"sourceDataset": "ilc_di12",
-			"path": "releases/49b0cc73161aeb24/income-inequality-gini.json",
+			"path": "releases/f14fd3bda234d089/income-inequality-gini.json",
 			"availableYears": [
 				2003,
 				2004,

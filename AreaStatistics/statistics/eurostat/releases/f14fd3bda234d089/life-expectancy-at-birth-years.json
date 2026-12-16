@@ -28,7 +28,7 @@
 		"providerName": "Eurostat",
 		"dataset": "Life expectancy by age and sex",
 		"datasetId": "demo_mlexpec",
-		"updated": "2026-11-26T11:00:00+0100",
+		"updated": "2026-12-10T23:00:00+0100",
 		"filters": {
 			"freq": "A",
 			"unit": "YR",
@@ -1502,7 +1502,7 @@
 			"country:UKR": 71.2
 		},
 		"2013": {
-			"country:ALB": 77.9,
+			"country:ALB": 78.0,
 			"country:AUT": 81.3,
 			"country:AZE": 74.7,
 			"country:BEL": 80.7,
@@ -1543,7 +1543,7 @@
 			"country:TUR": 78.2
 		},
 		"2014": {
-			"country:ALB": 78.2,
+			"country:ALB": 78.3,
 			"country:AUT": 81.4,
 			"country:AZE": 74.8,
 			"country:BEL": 81.1,
@@ -1586,7 +1586,7 @@
 			"country:UKR": 71.8
 		},
 		"2015": {
-			"country:ALB": 77.9,
+			"country:ALB": 78.0,
 			"country:ARM": 75.1,
 			"country:AUT": 81.2,
 			"country:AZE": 75.3,
@@ -1630,7 +1630,7 @@
 			"country:UKR": 72.5
 		},
 		"2016": {
-			"country:ALB": 78.5,
+			"country:ALB": 78.6,
 			"country:ARM": 75.1,
 			"country:AUT": 81.6,
 			"country:BEL": 81.3,
@@ -1674,7 +1674,7 @@
 			"country:XKX": 78.6
 		},
 		"2017": {
-			"country:ALB": 78.5,
+			"country:ALB": 78.6,
 			"country:ARM": 75.8,
 			"country:AUT": 81.6,
 			"country:AZE": 75.6,
@@ -1718,7 +1718,7 @@
 			"country:UKR": 73.3
 		},
 		"2018": {
-			"country:ALB": 78.9,
+			"country:ALB": 79.0,
 			"country:ARM": 76.7,
 			"country:AUT": 81.7,
 			"country:AZE": 76.0,
@@ -1804,7 +1804,7 @@
 			"country:UKR": 73.4
 		},
 		"2020": {
-			"country:ALB": 77.4,
+			"country:ALB": 77.3,
 			"country:AUT": 81.3,
 			"country:BEL": 80.8,
 			"country:BGR": 73.3,
@@ -1841,7 +1841,7 @@
 			"country:SWE": 82.4
 		},
 		"2021": {
-			"country:ALB": 75.5,
+			"country:ALB": 76.4,
 			"country:AUT": 81.3,
 			"country:BEL": 81.7,
 			"country:BGR": 71.2,
@@ -1916,6 +1916,7 @@
 			"country:TUR": 76.3
 		},
 		"2023": {
+			"country:ALB": 80.2,
 			"country:AUT": 81.9,
 			"country:BEL": 82.3,
 			"country:BGR": 75.7,
