@@ -8,12 +8,12 @@
 		"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
 		"attribution": "UNHCR, Refugee Population Statistics Database"
 	},
-	"retrievedAt": "2026-11-16T16:28:21.116330Z",
-	"activeSnapshot": "067f484344450344",
+	"retrievedAt": "2026-12-16T17:38:32.450411Z",
+	"activeSnapshot": "e4b41ac0c9a7badc",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=43907670328-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=49861350176-1",
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
 	},
 	"dataset": {
@@ -32,7 +32,7 @@
 		"fetch": {
 			"hostRows": 7802,
 			"hostPages": 8,
-			"originRows": 7673,
+			"originRows": 7618,
 			"originPages": 8
 		},
 		"indicators": {
@@ -60,24 +60,24 @@
 				}
 			},
 			"displacement.refugees-origin": {
-				"sourceRows": 7673,
-				"retainedObservations": 7490,
+				"sourceRows": 7618,
+				"retainedObservations": 7497,
 				"areasWithAnyNumericValue": 214,
 				"areasWithAnyPositiveValue": 206,
 				"firstPositiveYear": 1960,
 				"latestYear": 2025,
 				"latestNumericAreas": 206,
 				"latestPositiveAreas": 195,
-				"latestSum": 28287205,
+				"latestSum": 28299786,
 				"missingCodeRows": 0,
 				"missingValueRows": 0,
 				"excludedNonCountryObservations": {
-					"TIB": 62,
+					"TIB": 0,
 					"UNK": 66,
 					"XXA": 46
 				},
 				"excludedNonCountryTotals": {
-					"TIB": 1457730,
+					"TIB": 0,
 					"UNK": 78397304,
 					"XXA": 1236192
 				}
@@ -91,7 +91,7 @@
 				"latestYear": 2025,
 				"latestNumericAreas": 177,
 				"latestPositiveAreas": 157,
-				"latestSum": 8998097,
+				"latestSum": 8998098,
 				"missingCodeRows": 0,
 				"missingValueRows": 0,
 				"excludedNonCountryObservations": {
@@ -106,7 +106,7 @@
 				}
 			},
 			"displacement.asylum-seekers-origin": {
-				"sourceRows": 7673,
+				"sourceRows": 7618,
 				"retainedObservations": 4976,
 				"areasWithAnyNumericValue": 214,
 				"areasWithAnyPositiveValue": 214,
@@ -114,18 +114,18 @@
 				"latestYear": 2025,
 				"latestNumericAreas": 206,
 				"latestPositiveAreas": 204,
-				"latestSum": 7421389,
+				"latestSum": 7421390,
 				"missingCodeRows": 0,
 				"missingValueRows": 0,
 				"excludedNonCountryObservations": {
-					"TIB": 26,
+					"TIB": 0,
 					"UNK": 26,
 					"XXA": 26
 				},
 				"excludedNonCountryTotals": {
-					"TIB": 55,
+					"TIB": 0,
 					"UNK": 7093899,
-					"XXA": 135071
+					"XXA": 135076
 				}
 			},
 			"displacement.other-international-protection-host": {
@@ -152,7 +152,7 @@
 				}
 			},
 			"displacement.other-international-protection-origin": {
-				"sourceRows": 7673,
+				"sourceRows": 7618,
 				"retainedObservations": 9,
 				"areasWithAnyNumericValue": 2,
 				"areasWithAnyPositiveValue": 2,
@@ -162,7 +162,7 @@
 				"latestPositiveAreas": 2,
 				"latestSum": 7073664,
 				"missingCodeRows": 0,
-				"missingValueRows": 1621,
+				"missingValueRows": 1613,
 				"excludedNonCountryObservations": {
 					"TIB": 0,
 					"UNK": 1,
@@ -248,7 +248,7 @@
 			},
 			"sourceIndicator": "refugees",
 			"sourceDimension": "host",
-			"path": "releases/067f484344450344/refugees-host.json",
+			"path": "releases/e4b41ac0c9a7badc/refugees-host.json",
 			"availableYears": [
 				1951,
 				1952,
@@ -363,7 +363,7 @@
 			},
 			"sourceIndicator": "refugees",
 			"sourceDimension": "origin",
-			"path": "releases/067f484344450344/refugees-origin.json",
+			"path": "releases/e4b41ac0c9a7badc/refugees-origin.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -440,8 +440,8 @@
 				"latestYear": 2025,
 				"areasInLatestYear": 206,
 				"positiveAreasInLatestYear": 195,
-				"latestYearSum": 28287205,
-				"observations": 7490
+				"latestYearSum": 28299786,
+				"observations": 7497
 			}
 		},
 		{
@@ -469,7 +469,7 @@
 			},
 			"sourceIndicator": "asylum_seekers",
 			"sourceDimension": "host",
-			"path": "releases/067f484344450344/asylum-seekers-host.json",
+			"path": "releases/e4b41ac0c9a7badc/asylum-seekers-host.json",
 			"availableYears": [
 				2000,
 				2001,
@@ -506,7 +506,7 @@
 				"latestYear": 2025,
 				"areasInLatestYear": 177,
 				"positiveAreasInLatestYear": 157,
-				"latestYearSum": 8998097,
+				"latestYearSum": 8998098,
 				"observations": 4312
 			}
 		},
@@ -535,7 +535,7 @@
 			},
 			"sourceIndicator": "asylum_seekers",
 			"sourceDimension": "origin",
-			"path": "releases/067f484344450344/asylum-seekers-origin.json",
+			"path": "releases/e4b41ac0c9a7badc/asylum-seekers-origin.json",
 			"availableYears": [
 				2000,
 				2001,
@@ -572,7 +572,7 @@
 				"latestYear": 2025,
 				"areasInLatestYear": 206,
 				"positiveAreasInLatestYear": 204,
-				"latestYearSum": 7421389,
+				"latestYearSum": 7421390,
 				"observations": 4976
 			}
 		},
@@ -601,7 +601,7 @@
 			},
 			"sourceIndicator": "oip",
 			"sourceDimension": "host",
-			"path": "releases/067f484344450344/other-international-protection-host.json",
+			"path": "releases/e4b41ac0c9a7badc/other-international-protection-host.json",
 			"availableYears": [
 				2018,
 				2019,
@@ -649,7 +649,7 @@
 			},
 			"sourceIndicator": "oip",
 			"sourceDimension": "origin",
-			"path": "releases/067f484344450344/other-international-protection-origin.json",
+			"path": "releases/e4b41ac0c9a7badc/other-international-protection-origin.json",
 			"availableYears": [
 				2018,
 				2019,
@@ -697,7 +697,7 @@
 			},
 			"sourceIndicator": "idps",
 			"sourceDimension": "host",
-			"path": "releases/067f484344450344/idps-unhcr-assisted.json",
+			"path": "releases/e4b41ac0c9a7badc/idps-unhcr-assisted.json",
 			"availableYears": [
 				1993,
 				1994,
@@ -770,7 +770,7 @@
 			},
 			"sourceIndicator": "stateless",
 			"sourceDimension": "host",
-			"path": "releases/067f484344450344/stateless-host.json",
+			"path": "releases/e4b41ac0c9a7badc/stateless-host.json",
 			"availableYears": [
 				2004,
 				2005,
