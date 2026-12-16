@@ -1851,7 +1851,7 @@
 			"country:PHL": -19.39,
 			"country:PRI": 7.544,
 			"country:PRT": 5.66,
-			"country:PRY": -6.859,
+			"country:PRY": -10.182,
 			"country:PSE": -11.516,
 			"country:ROU": 0.9,
 			"country:RUS": 24.83,
@@ -2434,19 +2434,19 @@
 			"country:JAM": -6.221,
 			"country:JOR": 0.015,
 			"country:KEN": 8.124,
-			"country:KHM": 15.828,
+			"country:KHM": 18.149,
 			"country:KIR": -3.412,
 			"country:KOR": 29.29,
 			"country:LAO": 18.011,
 			"country:LBN": -35.813,
 			"country:LBR": -5.801,
-			"country:LKA": 4.843,
+			"country:LKA": -0.843,
 			"country:LSO": 3.839,
 			"country:LTU": 12.5,
 			"country:LUX": 38.32,
 			"country:MDA": 8.578,
 			"country:MDG": 45.875,
-			"country:MDV": 14.026,
+			"country:MDV": -31.683,
 			"country:MEX": 0.062,
 			"country:MHL": -13.072,
 			"country:MKD": 15.29,
@@ -2464,7 +2464,7 @@
 			"country:PAK": -3.128,
 			"country:PAN": -10.622,
 			"country:PER": 8.091,
-			"country:PHL": -15.308,
+			"country:PHL": -12.207,
 			"country:PRI": 7.544,
 			"country:PRT": 7.694,
 			"country:PRY": -5.507,
@@ -2560,19 +2560,19 @@
 			"country:JAM": -6.221,
 			"country:JOR": 0.015,
 			"country:KEN": 8.124,
-			"country:KHM": 15.828,
+			"country:KHM": 18.149,
 			"country:KIR": -3.412,
 			"country:KOR": 29.29,
 			"country:LAO": 18.011,
 			"country:LBN": -35.813,
 			"country:LBR": -5.801,
-			"country:LKA": 4.843,
+			"country:LKA": -0.843,
 			"country:LSO": 3.839,
 			"country:LTU": 12.5,
 			"country:LUX": 38.32,
 			"country:MDA": 8.578,
 			"country:MDG": 45.875,
-			"country:MDV": 14.026,
+			"country:MDV": -31.683,
 			"country:MEX": 0.062,
 			"country:MHL": -13.072,
 			"country:MKD": 15.29,
@@ -2590,7 +2590,7 @@
 			"country:PAK": -3.128,
 			"country:PAN": -10.622,
 			"country:PER": 8.091,
-			"country:PHL": -15.308,
+			"country:PHL": -12.207,
 			"country:PRI": 7.544,
 			"country:PRT": 7.694,
 			"country:PRY": -5.507,
@@ -8773,7 +8773,7 @@
 				"dataAgeYears": 0,
 				"carriedForward": false,
 				"sourceCode": "BA:382",
-				"indicatorNoteCodes": "T30:107",
+				"indicatorNoteCodes": "T30:358",
 				"sourceNoteCodes": "R1:3513",
 				"sourceNote": "ILOSTAT-Datenjahr 2008; veröffentlichter Originalwert, nicht interpoliert."
 			},
@@ -9205,7 +9205,7 @@
 				"dataAgeYears": 0,
 				"carriedForward": false,
 				"sourceCode": "BA:622",
-				"indicatorNoteCodes": "T30:208",
+				"indicatorNoteCodes": "T30:351",
 				"sourceNoteCodes": "R1:3513",
 				"sourceNote": "ILOSTAT-Datenjahr 2009; veröffentlichter Originalwert, nicht interpoliert."
 			},
@@ -17425,13 +17425,14 @@
 				"sourceNote": "ILOSTAT-Datenjahr 2020; veröffentlichter Originalwert, nicht interpoliert."
 			},
 			"country:PRY": {
-				"sourceYear": 2019,
-				"dataAgeYears": 1,
-				"carriedForward": true,
+				"sourceYear": 2020,
+				"dataAgeYears": 0,
+				"carriedForward": false,
 				"sourceCode": "BX:14043",
-				"indicatorNoteCodes": "T30:95",
+				"observationStatus": "B",
+				"indicatorNoteCodes": "T30:95_I11:264",
 				"sourceNoteCodes": "R1:3513",
-				"sourceNote": "ILOSTAT-Datenjahr 2019; letzter bis einschließlich 2020 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
+				"sourceNote": "ILOSTAT-Datenjahr 2020; veröffentlichter Originalwert, nicht interpoliert."
 			},
 			"country:PSE": {
 				"sourceYear": 2020,
@@ -22695,13 +22696,13 @@
 				"sourceNote": "ILOSTAT-Datenjahr 2017; letzter bis einschließlich 2025 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
 			},
 			"country:LKA": {
-				"sourceYear": 2024,
-				"dataAgeYears": 1,
-				"carriedForward": true,
+				"sourceYear": 2025,
+				"dataAgeYears": 0,
+				"carriedForward": false,
 				"sourceCode": "BA:1359",
 				"indicatorNoteCodes": "T30:147",
 				"sourceNoteCodes": "R1:3513",
-				"sourceNote": "ILOSTAT-Datenjahr 2024; letzter bis einschließlich 2025 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
+				"sourceNote": "ILOSTAT-Datenjahr 2025; veröffentlichter Originalwert, nicht interpoliert."
 			},
 			"country:LSO": {
 				"sourceYear": 2024,
@@ -22750,13 +22751,13 @@
 				"sourceNote": "ILOSTAT-Datenjahr 2022; letzter bis einschließlich 2025 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
 			},
 			"country:MDV": {
-				"sourceYear": 2019,
-				"dataAgeYears": 6,
-				"carriedForward": true,
-				"sourceCode": "BB:704",
+				"sourceYear": 2025,
+				"dataAgeYears": 0,
+				"carriedForward": false,
+				"sourceCode": "BA:17293",
 				"indicatorNoteCodes": "T30:137",
-				"sourceNoteCodes": "R1:3513",
-				"sourceNote": "ILOSTAT-Datenjahr 2019; letzter bis einschließlich 2025 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
+				"sourceNoteCodes": "R1:3513_S4:34",
+				"sourceNote": "ILOSTAT-Datenjahr 2025; veröffentlichter Originalwert, nicht interpoliert."
 			},
 			"country:MEX": {
 				"sourceYear": 2025,
@@ -22914,13 +22915,13 @@
 				"sourceNote": "ILOSTAT-Datenjahr 2025; veröffentlichter Originalwert, nicht interpoliert."
 			},
 			"country:PHL": {
-				"sourceYear": 2024,
-				"dataAgeYears": 1,
-				"carriedForward": true,
+				"sourceYear": 2025,
+				"dataAgeYears": 0,
+				"carriedForward": false,
 				"sourceCode": "BA:629",
 				"indicatorNoteCodes": "T30:143",
 				"sourceNoteCodes": "R1:3513",
-				"sourceNote": "ILOSTAT-Datenjahr 2024; letzter bis einschließlich 2025 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
+				"sourceNote": "ILOSTAT-Datenjahr 2025; veröffentlichter Originalwert, nicht interpoliert."
 			},
 			"country:PRI": {
 				"sourceYear": 2020,
@@ -23821,13 +23822,13 @@
 				"sourceNote": "ILOSTAT-Datenjahr 2017; letzter bis einschließlich 2026 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
 			},
 			"country:LKA": {
-				"sourceYear": 2024,
-				"dataAgeYears": 2,
+				"sourceYear": 2025,
+				"dataAgeYears": 1,
 				"carriedForward": true,
 				"sourceCode": "BA:1359",
 				"indicatorNoteCodes": "T30:147",
 				"sourceNoteCodes": "R1:3513",
-				"sourceNote": "ILOSTAT-Datenjahr 2024; letzter bis einschließlich 2026 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
+				"sourceNote": "ILOSTAT-Datenjahr 2025; letzter bis einschließlich 2026 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
 			},
 			"country:LSO": {
 				"sourceYear": 2024,
@@ -23876,13 +23877,13 @@
 				"sourceNote": "ILOSTAT-Datenjahr 2022; letzter bis einschließlich 2026 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
 			},
 			"country:MDV": {
-				"sourceYear": 2019,
-				"dataAgeYears": 7,
+				"sourceYear": 2025,
+				"dataAgeYears": 1,
 				"carriedForward": true,
-				"sourceCode": "BB:704",
+				"sourceCode": "BA:17293",
 				"indicatorNoteCodes": "T30:137",
-				"sourceNoteCodes": "R1:3513",
-				"sourceNote": "ILOSTAT-Datenjahr 2019; letzter bis einschließlich 2026 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
+				"sourceNoteCodes": "R1:3513_S4:34",
+				"sourceNote": "ILOSTAT-Datenjahr 2025; letzter bis einschließlich 2026 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
 			},
 			"country:MEX": {
 				"sourceYear": 2025,
@@ -24040,13 +24041,13 @@
 				"sourceNote": "ILOSTAT-Datenjahr 2025; letzter bis einschließlich 2026 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
 			},
 			"country:PHL": {
-				"sourceYear": 2024,
-				"dataAgeYears": 2,
+				"sourceYear": 2025,
+				"dataAgeYears": 1,
 				"carriedForward": true,
 				"sourceCode": "BA:629",
 				"indicatorNoteCodes": "T30:143",
 				"sourceNoteCodes": "R1:3513",
-				"sourceNote": "ILOSTAT-Datenjahr 2024; letzter bis einschließlich 2026 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
+				"sourceNote": "ILOSTAT-Datenjahr 2025; letzter bis einschließlich 2026 verfügbarer veröffentlichter Wert, unverändert fortgeführt und nicht interpoliert."
 			},
 			"country:PRI": {
 				"sourceYear": 2020,

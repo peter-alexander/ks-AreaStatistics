@@ -8,12 +8,12 @@
 		"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
 		"attribution": "International Labour Organization (ILO), ILOSTAT"
 	},
-	"retrievedAt": "2026-11-15T14:48:16.603237Z",
-	"activeSnapshot": "0d5e77f5313a9088",
+	"retrievedAt": "2026-12-16T02:58:05.774249Z",
+	"activeSnapshot": "a00bf3c0f914f06e",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=43726329079-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=49705960911-1",
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
 	},
 	"dataset": {
@@ -60,7 +60,7 @@
 			"filters": {
 				"classif1": "CUR_TYPE_PPP"
 			},
-			"path": "releases/0d5e77f5313a9088/minimum-wage-ppp-month.json",
+			"path": "releases/a00bf3c0f914f06e/minimum-wage-ppp-month.json",
 			"availableYears": [
 				1991,
 				1992,
@@ -135,7 +135,7 @@
 			"filters": {
 				"classif1": "CUR_TYPE_USD"
 			},
-			"path": "releases/0d5e77f5313a9088/minimum-wage-usd-month.json",
+			"path": "releases/a00bf3c0f914f06e/minimum-wage-usd-month.json",
 			"availableYears": [
 				1980,
 				1981,
@@ -213,7 +213,7 @@
 			"filters": {
 				"classif1": "OCU_SKILL_TOTAL"
 			},
-			"path": "releases/0d5e77f5313a9088/gender-pay-gap-unadjusted-percent.json",
+			"path": "releases/a00bf3c0f914f06e/gender-pay-gap-unadjusted-percent.json",
 			"availableYears": [
 				1969,
 				1970,

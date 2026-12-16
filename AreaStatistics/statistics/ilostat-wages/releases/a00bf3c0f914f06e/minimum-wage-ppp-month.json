@@ -3809,15 +3809,15 @@
 			"country:USA": 1257
 		},
 		"2026": {
-			"country:ALB": 981.311,
-			"country:CZE": 1363.282,
-			"country:HUN": 1584.477,
-			"country:MDA": 702.486,
-			"country:MKD": 1632.113,
-			"country:POL": 2185.908,
-			"country:ROU": 1818.201,
-			"country:TUR": 1824.114,
-			"country:UKR": 700.461,
+			"country:ALB": 980.723,
+			"country:CZE": 1365.444,
+			"country:HUN": 1586.99,
+			"country:MDA": 703.6,
+			"country:MKD": 1634.701,
+			"country:POL": 2185.388,
+			"country:ROU": 1816.389,
+			"country:TUR": 1827.006,
+			"country:UKR": 697.869,
 			"country:USA": 1257
 		}
 	}
