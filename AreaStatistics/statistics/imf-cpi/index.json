@@ -8,12 +8,12 @@
 		"licenseUrl": "https://www.imf.org/en/about/copyright-and-terms",
 		"attribution": "International Monetary Fund (IMF), Consumer Price Index (CPI)"
 	},
-	"retrievedAt": "2026-11-16T16:21:19.621142Z",
+	"retrievedAt": "2026-12-16T17:31:14.539037Z",
 	"activeSnapshot": "361bb6268dad9bdd",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=43906528733-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=49860086198-1",
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
 	},
 	"dataset": {
