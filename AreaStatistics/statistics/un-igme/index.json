@@ -8,13 +8,13 @@
 		"licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
 		"attribution": "United Nations Inter-agency Group for Child Mortality Estimation (UN IGME), via UNICEF Data Warehouse"
 	},
-	"retrievedAt": "2026-10-26T21:42:37.013160Z",
+	"retrievedAt": "2026-12-18T12:51:02.623801Z",
 	"activeSnapshot": "5ea544dac6f67595",
 	"areaRegistry": {
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-26T21:36:53.339854Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250,
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=40406581527-1"
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=50298911772-1"
 	},
 	"dataset": {
 		"sourcePage": "https://childmortality.org/",
