@@ -8,13 +8,13 @@
 		"licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
 		"attribution": "World Health Organization (WHO), Global Health Expenditure Database (GHED)"
 	},
-	"retrievedAt": "2026-11-18T15:59:19.642333Z",
+	"retrievedAt": "2026-12-18T13:23:52.361875Z",
 	"activeSnapshot": "13bf44dede477b15",
 	"areaRegistry": {
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250,
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=44341850971-1"
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=50304265523-1"
 	},
 	"indicators": [
 		{
