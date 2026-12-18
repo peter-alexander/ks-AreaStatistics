@@ -8,12 +8,12 @@
 		"licenseUrl": "https://datacatalog.worldbank.org/search/dataset/0067055/itu-data-hub",
 		"attribution": "International Telecommunication Union (ITU)"
 	},
-	"retrievedAt": "2026-11-18T15:54:37.820011Z",
-	"activeSnapshot": "9199e5062e6a75bf",
+	"retrievedAt": "2026-12-18T13:12:57.561545Z",
+	"activeSnapshot": "4697cdcf577e8166",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=44341019613-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=50302471996-1",
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
 	},
 	"dataset": {
@@ -53,7 +53,7 @@
 				]
 			},
 			"sourceIndicator": "IT_NET_USER",
-			"path": "releases/9199e5062e6a75bf/internet-users-percent.json",
+			"path": "releases/4697cdcf577e8166/internet-users-percent.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -97,12 +97,12 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 229,
 				"latestYear": 2025,
-				"areasInLatestYear": 11,
+				"areasInLatestYear": 47,
 				"areasInDefaultYear": 185,
-				"observations": 6413,
+				"observations": 6449,
 				"directObservations": 5089,
-				"fallbackObservations": 1324,
-				"fallbackAreas": 208
+				"fallbackObservations": 1360,
+				"fallbackAreas": 210
 			}
 		}
 	],
