@@ -1,13 +1,13 @@
 {
 	"schema": "kartensammlung.aquastat-build-diagnostics/v1",
-	"retrievedAt": "2026-11-21T14:39:26.099171Z",
+	"retrievedAt": "2026-12-21T15:21:34.265535Z",
 	"activeSnapshot": "48299fa9d891cc9e",
 	"registry": {
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250,
 		"m49AreaCount": 249,
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=44915045403-1"
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=50832791219-1"
 	},
 	"indicators": {
 		"water.water-stress-percent": {
