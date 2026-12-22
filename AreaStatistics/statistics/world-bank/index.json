@@ -8,10 +8,10 @@
 		"licenseUrl": "https://datacatalog.worldbank.org/public-licenses",
 		"attribution": "World Bank"
 	},
-	"retrievedAt": "2026-12-16T00:23:26.319412Z",
-	"activeSnapshot": "690e99121813f54c",
+	"retrievedAt": "2026-12-22T11:38:06.789479Z",
+	"activeSnapshot": "4535e2e027883fda",
 	"areaRegistry": {
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=49682882751-1",
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=51047743623-1",
 		"schema": "kartensammlung.area-registry/v1",
 		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250
@@ -29,7 +29,7 @@
 				"symbol": "t CO₂e"
 			},
 			"sourceIndicator": "EN.GHG.CO2.PC.CE.AR5",
-			"path": "releases/690e99121813f54c/co2-emissions-excluding-lulucf-per-capita.json",
+			"path": "releases/4535e2e027883fda/co2-emissions-excluding-lulucf-per-capita.json",
 			"availableYears": [
 				1970,
 				1971,
@@ -120,7 +120,7 @@
 				"symbol": "Mt CO₂e"
 			},
 			"sourceIndicator": "EN.GHG.ALL.MT.CE.AR5",
-			"path": "releases/690e99121813f54c/climate-ghg-total-excluding-lulucf-mtco2e.json",
+			"path": "releases/4535e2e027883fda/climate-ghg-total-excluding-lulucf-mtco2e.json",
 			"availableYears": [
 				1970,
 				1971,
@@ -212,7 +212,7 @@
 				"symbol": "t CO₂e"
 			},
 			"sourceIndicator": "EN.GHG.ALL.PC.CE.AR5",
-			"path": "releases/690e99121813f54c/climate-ghg-total-excluding-lulucf-per-capita.json",
+			"path": "releases/4535e2e027883fda/climate-ghg-total-excluding-lulucf-per-capita.json",
 			"availableYears": [
 				1970,
 				1971,
@@ -303,7 +303,7 @@
 				"symbol": "Mt CO₂e"
 			},
 			"sourceIndicator": "EN.GHG.CO2.MT.CE.AR5",
-			"path": "releases/690e99121813f54c/climate-co2-total-excluding-lulucf-mtco2e.json",
+			"path": "releases/4535e2e027883fda/climate-co2-total-excluding-lulucf-mtco2e.json",
 			"availableYears": [
 				1970,
 				1971,
@@ -395,7 +395,7 @@
 				"symbol": "kg CO₂e/PPP-$"
 			},
 			"sourceIndicator": "EN.GHG.CO2.RT.GDP.PP.KD",
-			"path": "releases/690e99121813f54c/climate-co2-intensity-gdp-ppp.json",
+			"path": "releases/4535e2e027883fda/climate-co2-intensity-gdp-ppp.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -466,7 +466,7 @@
 				"symbol": "Mt CO₂e"
 			},
 			"sourceIndicator": "EN.GHG.ALL.LU.MT.CE.AR5",
-			"path": "releases/690e99121813f54c/climate-ghg-total-including-lulucf-mtco2e.json",
+			"path": "releases/4535e2e027883fda/climate-ghg-total-including-lulucf-mtco2e.json",
 			"availableYears": [
 				2000,
 				2001,
@@ -526,7 +526,7 @@
 				"symbol": "Intl-$"
 			},
 			"sourceIndicator": "NY.GDP.MKTP.PP.CD",
-			"path": "releases/690e99121813f54c/gdp-ppp-current-intl-usd.json",
+			"path": "releases/4535e2e027883fda/gdp-ppp-current-intl-usd.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -570,9 +570,9 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 203,
 				"latestYear": 2025,
-				"areasInLatestYear": 185,
+				"areasInLatestYear": 194,
 				"broadCoverageThreshold": 153,
-				"areasInDefaultYear": 185
+				"areasInDefaultYear": 194
 			},
 			"classification": {
 				"type": "fixed",
@@ -599,7 +599,7 @@
 				"symbol": "Intl-$/Einw."
 			},
 			"sourceIndicator": "NY.GDP.PCAP.PP.CD",
-			"path": "releases/690e99121813f54c/gdp-per-capita-ppp-current-intl-usd.json",
+			"path": "releases/4535e2e027883fda/gdp-per-capita-ppp-current-intl-usd.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -643,9 +643,9 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 203,
 				"latestYear": 2025,
-				"areasInLatestYear": 185,
+				"areasInLatestYear": 194,
 				"broadCoverageThreshold": 153,
-				"areasInDefaultYear": 185
+				"areasInDefaultYear": 194
 			},
 			"classification": {
 				"type": "fixed",
@@ -672,7 +672,7 @@
 				"symbol": "2021 Intl-$"
 			},
 			"sourceIndicator": "NY.GDP.MKTP.PP.KD",
-			"path": "releases/690e99121813f54c/gdp-ppp-constant-2021-intl-usd.json",
+			"path": "releases/4535e2e027883fda/gdp-ppp-constant-2021-intl-usd.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -716,9 +716,9 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 199,
 				"latestYear": 2025,
-				"areasInLatestYear": 185,
+				"areasInLatestYear": 194,
 				"broadCoverageThreshold": 150,
-				"areasInDefaultYear": 185
+				"areasInDefaultYear": 194
 			},
 			"classification": {
 				"type": "fixed",
@@ -745,7 +745,7 @@
 				"symbol": "2021 Intl-$/Einw."
 			},
 			"sourceIndicator": "NY.GDP.PCAP.PP.KD",
-			"path": "releases/690e99121813f54c/gdp-per-capita-ppp-constant-2021-intl-usd.json",
+			"path": "releases/4535e2e027883fda/gdp-per-capita-ppp-constant-2021-intl-usd.json",
 			"availableYears": [
 				1990,
 				1991,
@@ -789,9 +789,9 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 199,
 				"latestYear": 2025,
-				"areasInLatestYear": 185,
+				"areasInLatestYear": 194,
 				"broadCoverageThreshold": 150,
-				"areasInDefaultYear": 185
+				"areasInDefaultYear": 194
 			},
 			"classification": {
 				"type": "fixed",
@@ -818,7 +818,7 @@
 				"symbol": "$"
 			},
 			"sourceIndicator": "NY.GNP.PCAP.CD",
-			"path": "releases/690e99121813f54c/gni-per-capita-atlas-current-usd.json",
+			"path": "releases/4535e2e027883fda/gni-per-capita-atlas-current-usd.json",
 			"availableYears": [
 				1962,
 				1963,
@@ -890,9 +890,9 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 207,
 				"latestYear": 2025,
-				"areasInLatestYear": 182,
+				"areasInLatestYear": 194,
 				"broadCoverageThreshold": 156,
-				"areasInDefaultYear": 182
+				"areasInDefaultYear": 194
 			},
 			"classification": {
 				"type": "fixed",
@@ -919,7 +919,7 @@
 				"symbol": "$"
 			},
 			"sourceIndicator": "NE.EXP.GNFS.CD",
-			"path": "releases/690e99121813f54c/trade-exports-current-usd.json",
+			"path": "releases/4535e2e027883fda/trade-exports-current-usd.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -988,14 +988,14 @@
 				2024,
 				2025
 			],
-			"defaultYear": 2024,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 194,
 				"latestYear": 2025,
-				"areasInLatestYear": 138,
+				"areasInLatestYear": 162,
 				"broadCoverageThreshold": 146,
-				"areasInDefaultYear": 171
+				"areasInDefaultYear": 162
 			},
 			"classification": {
 				"type": "fixed",
@@ -1022,7 +1022,7 @@
 				"symbol": "$"
 			},
 			"sourceIndicator": "NE.IMP.GNFS.CD",
-			"path": "releases/690e99121813f54c/trade-imports-current-usd.json",
+			"path": "releases/4535e2e027883fda/trade-imports-current-usd.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -1091,14 +1091,14 @@
 				2024,
 				2025
 			],
-			"defaultYear": 2024,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 194,
 				"latestYear": 2025,
-				"areasInLatestYear": 138,
+				"areasInLatestYear": 162,
 				"broadCoverageThreshold": 146,
-				"areasInDefaultYear": 171
+				"areasInDefaultYear": 162
 			},
 			"classification": {
 				"type": "fixed",
@@ -1125,7 +1125,7 @@
 				"symbol": "$"
 			},
 			"sourceIndicator": "NE.RSB.GNFS.CD",
-			"path": "releases/690e99121813f54c/trade-external-balance-current-usd.json",
+			"path": "releases/4535e2e027883fda/trade-external-balance-current-usd.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -1194,14 +1194,14 @@
 				2024,
 				2025
 			],
-			"defaultYear": 2024,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 194,
 				"latestYear": 2025,
-				"areasInLatestYear": 138,
+				"areasInLatestYear": 162,
 				"broadCoverageThreshold": 146,
-				"areasInDefaultYear": 171
+				"areasInDefaultYear": 162
 			},
 			"classification": {
 				"type": "fixed",
@@ -1227,7 +1227,7 @@
 				"symbol": "%"
 			},
 			"sourceIndicator": "NE.RSB.GNFS.ZS",
-			"path": "releases/690e99121813f54c/trade-external-balance-percent-gdp.json",
+			"path": "releases/4535e2e027883fda/trade-external-balance-percent-gdp.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -1296,14 +1296,14 @@
 				2024,
 				2025
 			],
-			"defaultYear": 2024,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 194,
 				"latestYear": 2025,
-				"areasInLatestYear": 138,
+				"areasInLatestYear": 162,
 				"broadCoverageThreshold": 146,
-				"areasInDefaultYear": 172
+				"areasInDefaultYear": 162
 			},
 			"classification": {
 				"type": "fixed",
@@ -1329,7 +1329,7 @@
 				"symbol": "%"
 			},
 			"sourceIndicator": "BN.CAB.XOKA.GD.ZS",
-			"path": "releases/690e99121813f54c/trade-current-account-balance-percent-gdp.json",
+			"path": "releases/4535e2e027883fda/trade-current-account-balance-percent-gdp.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -1398,14 +1398,14 @@
 				2024,
 				2025
 			],
-			"defaultYear": 2024,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 200,
 				"latestYear": 2025,
-				"areasInLatestYear": 136,
+				"areasInLatestYear": 157,
 				"broadCoverageThreshold": 150,
-				"areasInDefaultYear": 168
+				"areasInDefaultYear": 157
 			},
 			"classification": {
 				"type": "fixed",
@@ -1431,7 +1431,7 @@
 				"symbol": "%"
 			},
 			"sourceIndicator": "NE.TRD.GNFS.ZS",
-			"path": "releases/690e99121813f54c/trade-openness-percent-gdp.json",
+			"path": "releases/4535e2e027883fda/trade-openness-percent-gdp.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -1500,14 +1500,14 @@
 				2024,
 				2025
 			],
-			"defaultYear": 2024,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 194,
 				"latestYear": 2025,
-				"areasInLatestYear": 138,
+				"areasInLatestYear": 162,
 				"broadCoverageThreshold": 146,
-				"areasInDefaultYear": 172
+				"areasInDefaultYear": 162
 			},
 			"classification": {
 				"type": "fixed",
@@ -1533,7 +1533,7 @@
 				"symbol": "%"
 			},
 			"sourceIndicator": "NE.EXP.GNFS.ZS",
-			"path": "releases/690e99121813f54c/trade-exports-percent-gdp.json",
+			"path": "releases/4535e2e027883fda/trade-exports-percent-gdp.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -1602,14 +1602,14 @@
 				2024,
 				2025
 			],
-			"defaultYear": 2024,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 194,
 				"latestYear": 2025,
-				"areasInLatestYear": 138,
+				"areasInLatestYear": 162,
 				"broadCoverageThreshold": 146,
-				"areasInDefaultYear": 172
+				"areasInDefaultYear": 162
 			},
 			"classification": {
 				"type": "fixed",
@@ -1635,7 +1635,7 @@
 				"symbol": "%"
 			},
 			"sourceIndicator": "NE.IMP.GNFS.ZS",
-			"path": "releases/690e99121813f54c/trade-imports-percent-gdp.json",
+			"path": "releases/4535e2e027883fda/trade-imports-percent-gdp.json",
 			"availableYears": [
 				1960,
 				1961,
@@ -1704,14 +1704,14 @@
 				2024,
 				2025
 			],
-			"defaultYear": 2024,
+			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 194,
 				"latestYear": 2025,
-				"areasInLatestYear": 138,
+				"areasInLatestYear": 162,
 				"broadCoverageThreshold": 146,
-				"areasInDefaultYear": 172
+				"areasInDefaultYear": 162
 			},
 			"classification": {
 				"type": "fixed",
@@ -1737,7 +1737,7 @@
 				"symbol": "%"
 			},
 			"sourceIndicator": "BX.KLT.DINV.WD.GD.ZS",
-			"path": "releases/690e99121813f54c/investment-fdi-net-inflows-percent-gdp.json",
+			"path": "releases/4535e2e027883fda/investment-fdi-net-inflows-percent-gdp.json",
 			"availableYears": [
 				1970,
 				1971,
@@ -1801,9 +1801,9 @@
 				"registryAreas": 250,
 				"areasWithAnyValue": 203,
 				"latestYear": 2025,
-				"areasInLatestYear": 184,
+				"areasInLatestYear": 194,
 				"broadCoverageThreshold": 153,
-				"areasInDefaultYear": 184
+				"areasInDefaultYear": 194
 			},
 			"classification": {
 				"type": "fixed",
@@ -1829,7 +1829,7 @@
 				"symbol": "%"
 			},
 			"sourceIndicator": "BM.KLT.DINV.WD.GD.ZS",
-			"path": "releases/690e99121813f54c/investment-fdi-net-outflows-percent-gdp.json",
+			"path": "releases/4535e2e027883fda/investment-fdi-net-outflows-percent-gdp.json",
 			"availableYears": [
 				1970,
 				1971,
@@ -1891,11 +1891,11 @@
 			"defaultYear": 2025,
 			"coverage": {
 				"registryAreas": 250,
-				"areasWithAnyValue": 197,
+				"areasWithAnyValue": 198,
 				"latestYear": 2025,
-				"areasInLatestYear": 165,
-				"broadCoverageThreshold": 148,
-				"areasInDefaultYear": 165
+				"areasInLatestYear": 174,
+				"broadCoverageThreshold": 149,
+				"areasInDefaultYear": 174
 			},
 			"classification": {
 				"type": "fixed",
@@ -1921,7 +1921,7 @@
 				"symbol": "%"
 			},
 			"sourceIndicator": "GC.TAX.TOTL.GD.ZS",
-			"path": "releases/690e99121813f54c/fiscal-tax-revenue-percent-gdp.json",
+			"path": "releases/4535e2e027883fda/fiscal-tax-revenue-percent-gdp.json",
 			"availableYears": [
 				1972,
 				1973,
@@ -1975,14 +1975,15 @@
 				2021,
 				2022,
 				2023,
-				2024
+				2024,
+				2025
 			],
 			"defaultYear": 2021,
 			"coverage": {
 				"registryAreas": 250,
 				"areasWithAnyValue": 161,
-				"latestYear": 2024,
-				"areasInLatestYear": 93,
+				"latestYear": 2025,
+				"areasInLatestYear": 19,
 				"broadCoverageThreshold": 121,
 				"areasInDefaultYear": 128
 			},
