@@ -8,13 +8,13 @@
 		"licenseUrl": "https://www.oecd.org/en/about/terms-conditions.html",
 		"attribution": "OECD/IEA; Copernicus Climate Change Service ERA5; Global Human Settlement Layer (GHSL)"
 	},
-	"retrievedAt": "2026-11-26T19:05:38.652850Z",
+	"retrievedAt": "2026-12-26T15:43:55.289519Z",
 	"activeSnapshot": "3681e6e128d40c8d",
 	"areaRegistry": {
 		"schema": "kartensammlung.area-registry/v1",
-		"generatedAt": "2026-10-28T09:43:06.413646Z",
+		"generatedAt": "2026-11-28T11:49:18.846721Z",
 		"areaCount": 250,
-		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=45880968933-1"
+		"url": "https://peter-alexander.github.io/ks-AreaStatistics/AreaStatistics/area-registry-countries.json?build=51970022266-1"
 	},
 	"dataset": {
 		"url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.ENV.EPI&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_ECH%40EXT_TEMP_H&df%5Bvs%5D=2.0",
@@ -27,12 +27,12 @@
 		"requests": {
 			"HD_PW_EXP": {
 				"bytes": 1182792,
-				"sha256": "e571f7539ffd5e2c0c744cf9350409a29324bb10a516ed60b16ecdc0bc839ad8",
+				"sha256": "2071e3c26cca703dc384b64ee694714f4b78c771b447c390fc2484bee687eba4",
 				"lastModified": "2025-08-27"
 			},
 			"UTCI_PW_EXP": {
 				"bytes": 3470686,
-				"sha256": "d913a11d1e293b3ac6b38a675f8c0fb9a0b716a151376613caaf5b415002df69",
+				"sha256": "eee97e04b05b6b191095f6ab38d92f2cc39736d54a3072b36f1ca0f5c40cf3b5",
 				"lastModified": "2025-08-27"
 			}
 		},
